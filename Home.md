@@ -1,0 +1,1 @@
+this folder is to record my learning curve of HTML, CSS, mySQL and Javascripts. all files here are for learning. I would like to learn skills of full stack web developer. And could learn the coding skill with Ethan my son.
